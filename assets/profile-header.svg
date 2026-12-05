@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Jhony Sarria Revelo — Full-Stack Software Engineer</title>
+  <desc id="description">A dark indigo banner with a connected system diagram in cyan, violet, and mint.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10162b" />
+      <stop offset="0.55" stop-color="#171a38" />
+      <stop offset="1" stop-color="#101d2c" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#55e6d1" />
+      <stop offset="0.52" stop-color="#58b9ff" />
+      <stop offset="1" stop-color="#a98cff" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#735cff" stop-opacity="0.3" />
+      <stop offset="1" stop-color="#735cff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#dce8ff" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#background)" />
+  <rect width="1200" height="340" rx="22" fill="url(#grid)" />
+  <ellipse cx="985" cy="174" rx="285" ry="235" fill="url(#glow)" />
+  <path d="M0 296C236 266 354 341 574 302s370-54 626-17" fill="none" stroke="url(#accent)" stroke-opacity="0.7" stroke-width="2" />
+  <path d="M0 308C245 278 365 354 582 315s375-54 618-17" fill="none" stroke="#80d7e9" stroke-opacity="0.2" stroke-width="1" />
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="76" y="91" fill="#9fb0d0" font-size="15" font-weight="600" letter-spacing="2.5">SOFTWARE ENGINEER · COLOMBIA</text>
+    <text x="72" y="161" fill="#f4f7ff" font-size="48" font-weight="700" letter-spacing="-1.8">Jhony Sarria Revelo</text>
+    <text x="76" y="205" fill="#c2cde2" font-size="21" font-weight="500">Full-Stack Engineer</text>
+    <text x="76" y="242" fill="#8fa2c4" font-size="16">Commerce systems · APIs · reliable delivery</text>
+  </g>
+
+  <g transform="translate(806 69)" fill="none" stroke="url(#accent)" stroke-width="2">
+    <path d="M70 59 145 24l77 48-6 94-83 42-72-52z" stroke-opacity="0.62" />
+    <path d="m70 59 63 49 89-36M133 108l-2 100m2-100 83 58M70 59l-9 97m72-48 91 8" stroke-opacity="0.7" />
+    <path d="M61 156 5 181m212-15 74 30m-68-124 56-31m-145 167-41 40" stroke-opacity="0.3" stroke-dasharray="5 7" />
+    <circle cx="70" cy="59" r="8" fill="#151a34" />
+    <circle cx="145" cy="24" r="7" fill="#151a34" />
+    <circle cx="222" cy="72" r="10" fill="#151a34" />
+    <circle cx="216" cy="166" r="7" fill="#151a34" />
+    <circle cx="133" cy="208" r="9" fill="#151a34" />
+    <circle cx="61" cy="156" r="7" fill="#151a34" />
+    <circle cx="5" cy="181" r="4" fill="#55e6d1" stroke="none" />
+    <circle cx="291" cy="196" r="4" fill="#a98cff" stroke="none" />
+    <circle cx="278" cy="22" r="4" fill="#58b9ff" stroke="none" />
+  </g>
+
+  <g transform="translate(1040 292)" font-family="Consolas, monospace" font-size="12" fill="#9fb0d0">
+    <text x="0" y="0">JAVA  /  PYTHON  /  WEB</text>
+  </g>
+</svg>
