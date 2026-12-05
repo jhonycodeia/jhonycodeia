@@ -1,54 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-  <title id="title">Jhony Sarria Revelo — Full-Stack Software Engineer</title>
-  <desc id="description">A dark indigo banner with a connected system diagram in cyan, violet, and mint.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title description">
+  <title id="title">Jhony Sarria Revelo — Software Engineer</title>
+  <desc id="description">An editorial systems map connecting commerce, APIs, event streaming, and observable delivery.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10162b" />
-      <stop offset="0.55" stop-color="#171a38" />
-      <stop offset="1" stop-color="#101d2c" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10172b" />
+      <stop offset="0.58" stop-color="#151c35" />
+      <stop offset="1" stop-color="#102532" />
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#55e6d1" />
-      <stop offset="0.52" stop-color="#58b9ff" />
-      <stop offset="1" stop-color="#a98cff" />
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#66ead0" />
+      <stop offset="0.52" stop-color="#66bfff" />
+      <stop offset="1" stop-color="#baa4ff" />
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#735cff" stop-opacity="0.3" />
-      <stop offset="1" stop-color="#735cff" stop-opacity="0" />
+    <radialGradient id="aura">
+      <stop stop-color="#6e70ff" stop-opacity=".24" />
+      <stop offset="1" stop-color="#6e70ff" stop-opacity="0" />
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#dce8ff" stroke-opacity="0.045" stroke-width="1" />
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#d8e6ff" stroke-opacity=".045" />
     </pattern>
   </defs>
-  <rect width="1200" height="340" rx="22" fill="url(#background)" />
-  <rect width="1200" height="340" rx="22" fill="url(#grid)" />
-  <ellipse cx="985" cy="174" rx="285" ry="235" fill="url(#glow)" />
-  <path d="M0 296C236 266 354 341 574 302s370-54 626-17" fill="none" stroke="url(#accent)" stroke-opacity="0.7" stroke-width="2" />
-  <path d="M0 308C245 278 365 354 582 315s375-54 618-17" fill="none" stroke="#80d7e9" stroke-opacity="0.2" stroke-width="1" />
+  <rect width="1200" height="390" rx="24" fill="url(#bg)" />
+  <rect width="1200" height="390" rx="24" fill="url(#grid)" />
+  <ellipse cx="950" cy="188" rx="315" ry="260" fill="url(#aura)" />
+  <path d="M0 359C218 331 394 379 588 355s395-48 612-18" fill="none" stroke="url(#trace)" stroke-opacity=".72" stroke-width="2" />
 
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="76" y="91" fill="#9fb0d0" font-size="15" font-weight="600" letter-spacing="2.5">SOFTWARE ENGINEER · COLOMBIA</text>
-    <text x="72" y="161" fill="#f4f7ff" font-size="48" font-weight="700" letter-spacing="-1.8">Jhony Sarria Revelo</text>
-    <text x="76" y="205" fill="#c2cde2" font-size="21" font-weight="500">Full-Stack Engineer</text>
-    <text x="76" y="242" fill="#8fa2c4" font-size="16">Commerce systems · APIs · reliable delivery</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="72" y="55" width="14" height="14" rx="4" fill="#66ead0" />
+    <text x="99" y="67" fill="#bfcee4" font-size="15" font-weight="600">SOFTWARE ENGINEER  /  COLOMBIA</text>
+    <text x="68" y="147" fill="#f5f7ff" font-size="57" font-weight="700" letter-spacing="-2">Jhony Sarria</text>
+    <text x="72" y="186" fill="#d5e0f4" font-size="27" font-weight="500">Revelo</text>
+    <path d="M72 211h285" stroke="#91a2c2" stroke-opacity=".35" />
+    <text x="72" y="248" fill="#eff4ff" font-size="19" font-weight="600">Commerce systems. Reliable APIs.</text>
+    <text x="72" y="277" fill="#a9b9d3" font-size="17">Full-stack products built to ship and stay observable.</text>
+    <rect x="72" y="307" width="176" height="34" rx="17" fill="#15364a" stroke="#66ead0" stroke-opacity=".46" />
+    <circle cx="91" cy="324" r="4" fill="#66ead0" />
+    <text x="104" y="329" fill="#d9fff7" font-size="13" font-weight="600">OPEN TO OPPORTUNITIES</text>
   </g>
 
-  <g transform="translate(806 69)" fill="none" stroke="url(#accent)" stroke-width="2">
-    <path d="M70 59 145 24l77 48-6 94-83 42-72-52z" stroke-opacity="0.62" />
-    <path d="m70 59 63 49 89-36M133 108l-2 100m2-100 83 58M70 59l-9 97m72-48 91 8" stroke-opacity="0.7" />
-    <path d="M61 156 5 181m212-15 74 30m-68-124 56-31m-145 167-41 40" stroke-opacity="0.3" stroke-dasharray="5 7" />
-    <circle cx="70" cy="59" r="8" fill="#151a34" />
-    <circle cx="145" cy="24" r="7" fill="#151a34" />
-    <circle cx="222" cy="72" r="10" fill="#151a34" />
-    <circle cx="216" cy="166" r="7" fill="#151a34" />
-    <circle cx="133" cy="208" r="9" fill="#151a34" />
-    <circle cx="61" cy="156" r="7" fill="#151a34" />
-    <circle cx="5" cy="181" r="4" fill="#55e6d1" stroke="none" />
-    <circle cx="291" cy="196" r="4" fill="#a98cff" stroke="none" />
-    <circle cx="278" cy="22" r="4" fill="#58b9ff" stroke="none" />
-  </g>
-
-  <g transform="translate(1040 292)" font-family="Consolas, monospace" font-size="12" fill="#9fb0d0">
-    <text x="0" y="0">JAVA  /  PYTHON  /  WEB</text>
+  <g transform="translate(680 52)" font-family="Arial, Helvetica, sans-serif">
+    <path d="M36 89H412M36 169H412M36 249H412" stroke="url(#trace)" stroke-opacity=".38" stroke-width="2" />
+    <path d="M115 89V249m110-160V249m110-160V249" stroke="#8094b8" stroke-opacity=".18" stroke-dasharray="3 6" />
+    <g>
+      <rect x="0" y="36" width="142" height="73" rx="12" fill="#19243b" stroke="#66ead0" stroke-opacity=".76" />
+      <rect x="0" y="36" width="4" height="73" rx="2" fill="#66ead0" />
+      <text x="17" y="64" fill="#87ead7" font-size="11" font-weight="700" letter-spacing="1">EXPERIENCE</text>
+      <text x="17" y="87" fill="#f3f6ff" font-size="16" font-weight="600">Commerce</text>
+      <text x="17" y="101" fill="#9bacc8" font-size="10">SAP · Spartacus · React</text>
+    </g>
+    <g>
+      <rect x="157" y="116" width="142" height="73" rx="12" fill="#19243b" stroke="#66bfff" stroke-opacity=".78" />
+      <rect x="157" y="116" width="4" height="73" rx="2" fill="#66bfff" />
+      <text x="174" y="144" fill="#8dcfff" font-size="11" font-weight="700" letter-spacing="1">APPLICATIONS</text>
+      <text x="174" y="167" fill="#f3f6ff" font-size="16" font-weight="600">APIs &amp; services</text>
+      <text x="174" y="181" fill="#9bacc8" font-size="10">Spring · FastAPI · Node.js</text>
+    </g>
+    <g>
+      <rect x="314" y="196" width="142" height="73" rx="12" fill="#19243b" stroke="#baa4ff" stroke-opacity=".82" />
+      <rect x="314" y="196" width="4" height="73" rx="2" fill="#baa4ff" />
+      <text x="331" y="224" fill="#c8b8ff" font-size="11" font-weight="700" letter-spacing="1">OPERATIONS</text>
+      <text x="331" y="247" fill="#f3f6ff" font-size="16" font-weight="600">Ship &amp; observe</text>
+      <text x="331" y="261" fill="#9bacc8" font-size="10">Docker · CI/CD · Grafana</text>
+    </g>
+    <g fill="url(#trace)" stroke="#16213a" stroke-width="4">
+      <circle cx="142" cy="89" r="6" />
+      <circle cx="299" cy="169" r="6" />
+      <circle cx="412" cy="249" r="6" />
+    </g>
+    <text x="0" y="310" fill="#8fa1c0" font-size="11" font-weight="600" letter-spacing="1.4">PRODUCT THINKING  /  ENGINEERING CRAFT</text>
   </g>
 </svg>

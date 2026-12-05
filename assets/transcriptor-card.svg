@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390" role="img" aria-labelledby="title description">
+  <title id="title">Transcriptor Local — on-device speech transcription</title>
+  <desc id="description">Windows audio and microphone enter local Whisper; the transcript is saved as a text file.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111a31"/><stop offset="1" stop-color="#12303a"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#62e8d0"/><stop offset="1" stop-color="#66bfff"/></linearGradient>
+  </defs>
+  <rect width="620" height="390" rx="20" fill="url(#bg)" />
+  <path d="M0 326h620" stroke="#8db7c6" stroke-opacity=".18" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="34" y="47" fill="#9bb0ce" font-size="12" font-weight="700" letter-spacing="1.8">TRANSCRIPTOR LOCAL</text>
+    <text x="34" y="77" fill="#f3f7ff" font-size="22" font-weight="700">Speech stays on your device.</text>
+    <text x="34" y="99" fill="#aabbcf" font-size="13">Capture  ·  transcribe  ·  save</text>
+    <rect x="34" y="132" width="164" height="60" rx="10" fill="#1b2941" stroke="#62e8d0" stroke-opacity=".52" />
+    <text x="49" y="157" fill="#eaf6ff" font-size="13" font-weight="600">Windows audio</text>
+    <path d="M49 175h10l5-10 7 17 7-14 7 7h27" fill="none" stroke="url(#wave)" stroke-width="2" />
+    <rect x="34" y="208" width="164" height="60" rx="10" fill="#1b2941" stroke="#66bfff" stroke-opacity=".52" />
+    <text x="49" y="233" fill="#eaf6ff" font-size="13" font-weight="600">Microphone</text>
+    <path d="M49 251h7l5-8 5 15 6-12 7 5h32" fill="none" stroke="url(#wave)" stroke-width="2" />
+    <path d="M198 162h43v27h18m-61 49h43v-27h18" fill="none" stroke="#66e8d0" stroke-opacity=".82" stroke-width="2" />
+    <circle cx="258" cy="189" r="4" fill="#66e8d0"/><circle cx="258" cy="211" r="4" fill="#66bfff"/>
+    <rect x="274" y="154" width="137" height="78" rx="13" fill="#243050" stroke="#b49cff" stroke-opacity=".84" />
+    <text x="292" y="181" fill="#c4b3ff" font-size="11" font-weight="700" letter-spacing="1">LOCAL ENGINE</text>
+    <text x="292" y="205" fill="#f5f3ff" font-size="17" font-weight="700">Whisper</text>
+    <text x="292" y="220" fill="#aeb5d6" font-size="11">faster-whisper</text>
+    <path d="M411 193h37" stroke="#baa4ff" stroke-width="2"/><path d="m442 187 8 6-8 6" fill="none" stroke="#baa4ff" stroke-width="2"/>
+    <rect x="459" y="165" width="124" height="56" rx="10" fill="#183735" stroke="#62e8d0" stroke-opacity=".7" />
+    <path d="M476 183h13l5-6 5 6h18m-41 10h32m-32 8h24" stroke="#8cebdc" stroke-width="1.5" fill="none" />
+    <text x="538" y="198" fill="#defff7" font-size="14" font-weight="700">.txt</text>
+    <text x="34" y="357" fill="#90a8c2" font-size="12">PYTHON  ·  PYSIDE6  ·  WINDOWS AUDIO</text>
+    <circle cx="561" cy="354" r="4" fill="#62e8d0" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-labelledby="title description">
+  <title id="title">G+ Knowledge Management</title>
+  <desc id="description">Connected knowledge nodes group documents by business area, category, and process.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17172f"/><stop offset="1" stop-color="#22223a"/></linearGradient><linearGradient id="link" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#b49aff"/><stop offset="1" stop-color="#69dacc"/></linearGradient></defs>
+  <rect width="620" height="300" rx="18" fill="url(#bg)" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="28" y="38" fill="#c2acff" font-size="11" font-weight="700" letter-spacing="1.5">ACADEMIC PROJECT</text>
+    <text x="28" y="65" fill="#f5f4ff" font-size="20" font-weight="700">G+ Knowledge Management</text>
+    <path d="m165 157 93-51 92 57 91-55m-183 55-70 73m70-73 92 74m0-74 91 74m-183-131 2 131" fill="none" stroke="url(#link)" stroke-opacity=".62" stroke-width="2" />
+    <g fill="#202744" stroke="#b49aff" stroke-width="1.5">
+      <circle cx="165" cy="157" r="29"/><circle cx="258" cy="106" r="22"/><circle cx="350" cy="163" r="26"/><circle cx="441" cy="108" r="21"/><circle cx="187" cy="230" r="20"/><circle cx="350" cy="237" r="23"/><circle cx="441" cy="237" r="20"/>
+    </g>
+    <g fill="#efeaff" font-size="10" font-weight="600" text-anchor="middle">
+      <text x="165" y="160">AREA</text><text x="258" y="109">DOC</text><text x="350" y="166">CATEGORY</text><text x="441" y="111">DOC</text><text x="187" y="233">PROCESS</text><text x="350" y="240">CAPSULE</text><text x="441" y="240">PROCESS</text>
+    </g>
+    <g fill="#79e0d1"><circle cx="165" cy="157" r="3"/><circle cx="350" cy="163" r="3"/><circle cx="350" cy="237" r="3"/></g>
+    <text x="28" y="271" fill="#a4a1c7" font-size="11">JAVA  ·  SPRING  ·  PRIMEFACES  ·  POSTGRESQL</text>
+  </g>
+</svg>
